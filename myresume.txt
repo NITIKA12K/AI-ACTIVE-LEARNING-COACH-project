@@ -1,0 +1,19 @@
+Name: Rahul Sharma
+
+Education:
+B.Tech Computer Science
+
+Skills:
+Python
+SQL
+Git
+
+Projects:
+Student Management System
+AI Resume Analyzer
+
+Experience:
+Fresher
+
+Certifications:
+Python Basics
