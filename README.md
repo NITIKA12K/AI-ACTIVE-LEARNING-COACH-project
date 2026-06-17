@@ -1,0 +1,2 @@
+# AI-ACTIVE-LEARNING-COACH-project
+AI project 2026 JUNE
